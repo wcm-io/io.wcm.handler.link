@@ -3,6 +3,7 @@
 Link resolving, processing and markup generation.
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.wcm/io.wcm.handler.link)](https://repo1.maven.org/maven2/io/wcm/io.wcm.handler.link/)
+[![Maven Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.handler.link'%5D.downloads&label=downloads)](https://repo1.maven.org/maven2/io/wcm/io.wcm.handler.link/)
 
 
 ### Documentation
